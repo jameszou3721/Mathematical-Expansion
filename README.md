@@ -21,7 +21,8 @@ Our Flexible Isometric Expansion framework maps 100% of a pre-trained compact Tr
 
 
 
-##2. Repository Structure
+##
+2. Repository Structure
 
 • verify_upward_isometric_embedding.py: Closed-form Step = 0 synthesis and logit fidelity verification (0.5B to 7.62B)
 
