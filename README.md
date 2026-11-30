@@ -19,7 +19,11 @@ Our Flexible Isometric Expansion framework maps 100% of a pre-trained compact Tr
 3. RoPE-Preserving GQA Head Expansion: Uses frequency-aligned head embeddings Q_head to preserve rotary angles across unequal head dimensions while initializing new heads on P_perp with zero output projections for immediate symmetry breaking.
 4. SwiGLU Widening & Identity-Residual Depth Expansion: Expands feed-forward layers on P_perp and embeds additional layers as exact identity maps at Step = 0 that begin learning immediately at Step = 1.
 
+
+
 2. Repository Structure
+
+
 
 • verify_upward_isometric_embedding.py: Closed-form Step = 0 synthesis and logit fidelity verification (0.5B to 7.62B)
 • train_1000qa_upward_7b.py: Downstream instruction adaptation and retention evaluation
