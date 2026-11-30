@@ -2,6 +2,8 @@
 
 Official repository for "Flexible Isometric Expansion of Compact Language Models: Preserving Old Knowledge While Enabling New Knowledge Growth" (Dingguo Zou, 2026).
 • Read Full Preprint Paper: https://doi.org/10.5281/zenodo.24577758
+
+
 • Companion Paper (Downward Compression): github.com (DOI: https://doi.org/10.5281/zenodo.24512092)
 
 
