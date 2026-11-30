@@ -34,7 +34,7 @@ Our Flexible Isometric Expansion framework maps 100% of a pre-trained compact Tr
 
 • requirements.txt: Python dependencies
 
-• paper/: Preprint LaTeX source and compiled PDF
+
 
 3. Quickstart & Key Results  
 
