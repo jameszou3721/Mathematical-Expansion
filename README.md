@@ -1,8 +1,8 @@
 # Mathematical-Expansion
-Official repository for "Flexible Isometric Expansion of Compact Language Models: Preserving Old Knowledge While Enabling New Knowledge Growth"
 
-• Read Full Preprint Paper: doi.org(https://doi.org/10.5281/zenodo.24577758)
-• Companion Paper (Downward Compression): github.com (https://doi.org/10.5281/zenodo.24512092)
+Official repository for "Flexible Isometric Expansion of Compact Language Models: Preserving Old Knowledge While Enabling New Knowledge Growth" (Dingguo Zou, 2026).
+• Read Full Preprint Paper: https://doi.org/10.5281/zenodo.24577758
+• Companion Paper (Downward Compression): github.com (DOI: https://doi.org/10.5281/zenodo.24512092)
 
 
 
@@ -24,7 +24,7 @@ Our Flexible Isometric Expansion framework maps 100% of a pre-trained compact Tr
 • requirements.txt: Python dependencies
 • paper/: Preprint LaTeX source and compiled PDF
 
-3. Quickstart & Key Results
+3. Quickstart & Key Results  
 
 Install dependencies:
 pip install -r requirements.txt
