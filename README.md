@@ -45,8 +45,11 @@ python verify_upward_isometric_embedding.py
 Run downstream adaptation on 1,000 Q&A pairs:
 python train_1000qa_upward_7b.py
 Key Results (Qwen2.5-0.5B-Instruct to Qwen2.5-7B-Instruct, Step = 0):
+
 • Empty 7.62B Skeleton (Before Mapping): Max Logit Error = 25.032629 | Argmax Match = 0.00% | 20-Token Match = No
+
 • Flexible Isometric (Unscaled eps = 1e-6): Max Logit Error = 0.085488 | Mean Logit Error = 0.007709 | 20-Token Match = Diverges at Token 6
+
 • Flexible Isometric + Epsilon Scaling (eps = 2.5e-7): Max Logit Error = 0.000234 | Mean Logit Error = 0.000009 | Argmax Match = 100.00% | 20-Token Match = True (100% Exact)
 
 
