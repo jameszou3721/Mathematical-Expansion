@@ -26,6 +26,8 @@ Our Flexible Isometric Expansion framework maps 100% of a pre-trained compact Tr
 
 
 • verify_upward_isometric_embedding.py: Closed-form Step = 0 synthesis and logit fidelity verification (0.5B to 7.62B)
+
+
 • train_1000qa_upward_7b.py: Downstream instruction adaptation and retention evaluation
 • chat_upward_7b.py: Interactive CLI chat with the Step = 0 synthesized 7.62B model
 • chat_trained_7b.py: Interactive CLI chat with the post-adaptation 7.62B model
